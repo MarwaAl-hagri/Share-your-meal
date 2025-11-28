@@ -1,0 +1,232 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Cairo", sans-serif;
+    direction: rtl;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: "Cairo", sans-serif;
+    background: #f2f2f2;
+    border: 5px solid #17412a;
+}
+
+
+/* Header */
+.header {
+    width: 100%;
+    background: #17412a;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    position: fixed;
+    direction: rtl;
+}
+
+header .logo img {
+    height: 80px;
+    width: 80px;
+      display: flex;
+    align-items: center;
+}
+
+.nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.nav a:hover {
+    font-weight: bold;
+    border-bottom: 2px solid white;
+}
+
+
+
+.nav a {
+    position: relative;
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 18px;
+    padding-bottom: 5px;
+}
+
+.nav a:hover {
+    border-bottom: 2px solid white;
+}
+
+/* main section */
+.contact {
+    color: #17412a;
+    justify-content: center;
+    justify-items: center;
+    margin-top: 150px;
+}
+
+.contact-section {
+    display: flex;
+    justify-content: center;
+    direction: rtl;
+    margin-top: 20px;
+}
+
+/* for the image */
+.query {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border: 3px solid #17412a;
+    border-radius: 10px;
+    margin-left: 10px;
+    margin-top: 20.5px;
+}
+
+
+/* form for connection*/
+.form-box {
+    justify-content: center;
+    background: white;
+    padding-top: 20px;
+   
+}
+
+form label {
+    display: block;
+    margin: 10px 5px;
+    color: #17412a;
+    font-weight: bold;
+    direction: ltr;
+}
+
+
+
+form input,textarea {
+    width: 90%;
+    border-radius: 4px;
+    padding: 8px;
+    border: 1px solid #17412a;
+    direction: ltr;
+}
+
+/* for the button */
+
+.button {
+    display: flex;
+    gap: 10px;
+    margin-left: 20px;
+    padding-top: 20px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #17412a;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 18px;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+button:hover {
+    background: #cc5f12;
+}
+
+/* for footer */
+.main-footer {
+    direction: ltr;
+    text-align: center;
+    padding: 20px;
+    background: #17412a;
+    color: white;
+    bottom: 0;
+    width: 100%;
+    font-size: 14px;
+}
+ 
+/* for media */
+
+
+@media (max-width: 768px) {
+
+    body {
+        padding-top: 120px;
+    }
+
+    /* Header */
+    .header {
+        padding: 10px 20px;
+    }
+
+    .logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .nav a {
+        font-size: 14px;
+        margin-left: 10px;
+    }
+
+    /* Container becomes column */
+    .container {
+        flex-direction: column;
+        padding: 0 10px;
+    }
+
+    /* Left side */
+    .left-side {
+        width: 100%;
+        margin-right: 0;
+        padding: 20px;
+    }
+
+    .video-box iframe {
+        height: 250px;
+    }
+
+    /* Right side */
+    .right-side {
+        width: 100%;
+        margin-left: 0;
+        padding: 20px 10px;
+    }
+
+    /* Form elements full width */
+    form label,
+    form input,
+    textarea {
+        width: 90%;
+    }
+
+    .buttons {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    button,
+    #getLocation {
+        width: 80%;
+        margin-right: 0;
+    }
+
+    #map {
+        width: 80%;
+        margin: 10px auto;
+        display: block;
+    }
+
+    /* Footer */
+    .main-footer {
+        font-size: 14px;
+        padding: 15px;
+    }
+}

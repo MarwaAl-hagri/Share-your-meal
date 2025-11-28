@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Cairo", sans-serif;
+  direction: rtl;
+}
+
+body {
+  border: 5px solid #17412a;
+
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Header */
+.header {
+  width: 100%;
+  background: #17412a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  position: fixed;
+  z-index: 10;
+}
+
+.header .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 10;
+}
+
+.header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+
+.nav a {
+  position: relative;
+  margin-left: 20px;
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+}
+
+.nav a:hover {
+  border-bottom: 2px solid white;
+  cursor: pointer;
+}
+
+header .logo img {
+  height: 80px;
+  width: 80px;
+}
+
+
+/* end header */
+
+/* Hero Section */
+.hero {
+  background-image: url(photos/background.png);
+  height: 100;
+  width: 200;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  place-content: center;
+  text-align: center;
+  padding-top: 120px;
+
+}
+
+
+.hero .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 1;
+}
+
+.hero .content {
+  position: relative;
+  z-index: 10;
+  max-width: 600px;
+  justify-items: center;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+
+.hero h1 {
+  font-size: 50px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #17412a;
+  z-index: 10;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 450px;
+  color: white;
+  z-index: 10;
+}
+
+.hero a {
+  display: inline-block;
+  background-color: #17412a;
+  color: wheat;
+  border-radius: 20px;
+  padding: 15px 35px;
+  margin-top: 40px;
+  font-size: 20px;
+  text-decoration: none;
+  transition: 0.1s;
+}
+
+.hero a:hover {
+  background-color: orangered;
+  letter-spacing: 2px;
+}
+
+
+/* responsive for mobil */
+@media (mix-widdth: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 10px;
+
+  }
+  .nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav a {
+  padding: 8px;
+  }
+
+  .hero h1 {
+    font-size: 14px;
+  }
+
+  .hero p {
+    font-size: 14px;
+    margin: 0 auto;
+  }
+
+  .hero a {
+    font-size: 14px;
+    padding: 12px 25px;
+  }
+}

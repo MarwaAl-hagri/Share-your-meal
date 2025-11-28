@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Share Your Meal</title>
+    <link rel="stylesheet" href="sharestyle.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <img src="photos/logo.png" alt="logo">
+        </div>
+
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="share.html">Share Meal</a>
+            <a href="volunteer.html">Volunteer</a>
+            <a href="contact us.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Left Side -->
+        <div class="left-side">
+            <div class="video-box">
+                <iframe width="380" height="240" src="https://www.youtube.com/embed/-LGLlY2ZjWU?si=kSFhaBPzVsjNih2t"
+                    frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+
+        <!-- Right Side -->
+        <div class="right-side">
+
+            <div class="start-box">
+                <h2>Share Your Meal</h2>
+                <p><sub>Stop Wasting Food</sub></p>
+            </div>
+
+
+            <form action="resopnsefor share.html" method="post" id="form">
+
+                <label for="firstname">First Name and Surname</label>
+                <input type="text" id="firstname" name="firstname" placeholder="or restaurant's name" required><br>
+
+                <label for="phone">Your Number</label>
+                <input type="text" id="phone" name="number" placeholder="770000000" required><br>
+
+                <label for="date">Date</label>
+                <input type="date" id="date" name="date" required><br>
+
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="3" placeholder="additonal information"></textarea><br>
+
+                <!-- the map button -->
+                <a href="map.html" id="map">Share location</a>
+
+                <!-- for the buttons -->
+                <div class="buttons">
+                    <button type="submit" id="btn">Submit</button>
+                    <button type="reset">Clear</button>
+                    <p id="result"></p>
+                </div>
+
+                <!-- for a paragraph -->
+
+                <div class="terms">
+                    <p>
+                        Once the form is filled, a nearby volunteer will reach you
+                    </p>
+                </div>
+            </form>
+
+
+        </div> <!-- end right-side -->
+
+    </div> <!-- end container -->
+
+    <footer class="main-footer">
+        📍 Yemen, Sana'a City
+        📧 share.Yefood@gmail.com
+        🕒 8 AM - 6 PM, Sun-Thu
+    </footer>
+
+    <script>
+
+        let btn = document.getElementById('btn');
+
+        let result = document.getElementById('result');
+
+        btn.addEventListener('click', () => {
+            let choice = confirm('Are you sure?');
+
+            if (choice) {
+                result.innerHTML = 'You clicked OK';
+            }
+            else {
+                result.innerHTML = 'You clicked CANCEL';
+            }
+        });
+    </script>
+
+</body>
+
+</html>

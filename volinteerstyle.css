@@ -1,0 +1,268 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Cairo", sans-serif;
+    direction: rtl;
+}
+
+body {
+    
+    font-family: "Cairo", sans-serif;
+    background: #f2f2f2;
+    border: 5px solid #17412a;
+}
+
+/* header */
+.header {
+    position: fixed;
+    width: 100%;
+    background: #17412a;
+    display: flex;
+    justify-content: space-between;
+    justify-items: center;
+    padding: 15px 40px;
+}
+
+.header .logo {
+    display: flex;
+    align-items: center;
+    width: 80px;
+    height: 80px;
+}
+
+.header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.nav a {
+    position: relative;
+    margin-left: 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding-bottom: 5px;
+}
+
+.nav a:hover,
+.nav .active {
+    font-weight: bold;
+    border-bottom: 2px solid white;
+}
+
+
+/* main section */
+.intro {
+    justify-content: center;
+    justify-items: center;
+    color: #17412a;
+    margin-top: 150px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    direction: rtl;
+}
+
+/* for image */
+.volunteer {
+    width: 500px;
+    height: 600px;
+    object-fit: cover;
+    border: 3px solid #17412a;
+    border-radius: 10px;
+    margin-left: 10px;
+    margin-top: 20.5px;
+    margin-bottom: 40px;
+}
+
+
+.contact-section {
+    display: flex;
+    justify-content: center;
+    direction: rtl;
+}
+
+
+form label {
+    display: block;
+    margin: 10px 5px;
+    color: #17412a;
+    font-weight: bold;
+    direction: ltr;
+}
+
+form input {
+    width: 50%;
+    padding: 10px;
+    border: 1px solid #17412a;
+    border-radius: 4px;
+    margin-bottom: 1px;
+    margin-right: 150px;
+}
+
+textarea {
+    width: 50%;
+    border-radius: 4px;
+    padding: 10px;
+    margin-right: 150px;
+    border: 1px solid #17412a;
+    direction: ltr;
+}
+
+#Governorates {
+    width: 50%;
+    padding: 10px;
+    border: 1px solid #17412a;
+    border-radius: 4px;
+    margin-bottom: 1px;
+    margin-right: 150px;
+    direction: ltr;
+}
+
+#availability {
+    width: 50%;
+    padding: 10px;
+    border: 1px solid #17412a;
+    border-radius: 4px;
+    margin-bottom: 1px;
+    margin-right: 150px;
+    direction: ltr;
+}
+
+
+/* for the button */
+
+.button {
+    display: flex;
+    margin-right: 160px;
+    padding-top: 20px;
+    width: 100%;
+}
+
+button {
+    padding: 12px;
+    background: #17412a;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 18px;
+    margin-left: 20px;
+}
+
+button:hover {
+    background: #cc5f12;
+}
+
+/* for footer */
+.main-footer {
+    direction: ltr;
+    text-align: center;
+    padding: 20px;
+    background: #17412a;
+    color: white;
+    bottom: 0;
+    width: 100%;
+    font-size: 14px;
+}
+
+
+
+/* for midea */
+/* ------------------------ */
+/*   Responsive for Mobile  */
+/* ------------------------ */
+
+@media (max-width: 768px) {
+
+    body {
+        border-width: 3px;
+    }
+
+    /* Header */
+    .header {
+        padding: 10px 20px;
+    }
+
+    .header .logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .nav a {
+        font-size: 14px;
+        margin-left: 10px;
+    }
+
+    /* Intro text */
+    .intro {
+        margin-top: 120px;
+        text-align: center;
+        padding: 0 10px;
+    }
+
+    /* Container becomes column */
+    .container {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 15px;
+    }
+
+    /* Image */
+    .volunteer {
+        width: 250px;
+        height: 320px;
+        margin: 20px auto;
+        display: block;
+    }
+
+    /* Contact section */
+    .contact-section {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    /* Form Labels */
+    form label {
+        width: 100%;
+        text-align: left;
+        margin-left: 0;
+    }
+
+    /* Form Inputs and textarea */
+    form input,
+    textarea,
+    #Governorates,
+    #availability {
+        width: 90%;
+        margin-right: 0;
+        margin-left: 0;
+        display: block;
+    }
+
+    /* Buttons */
+    .button {
+        flex-direction: column;
+        width: 90%;
+        margin: 20px auto;
+        padding-top: 10px;
+    }
+
+    button {
+        width: 100%;
+        margin-left: 0;
+        font-size: 16px;
+    }
+
+    /* Footer */
+    .main-footer {
+        font-size: 13px;
+        padding: 15px;
+    }
+}

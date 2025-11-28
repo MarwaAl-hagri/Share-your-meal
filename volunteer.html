@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer with us</title>
+    <link rel="stylesheet" href="volinteerstyle.css">
+</head>
+
+<body>
+    <!--start hdear-->
+    <header class="header">
+        <div class="container">
+            <!--for the logo-->
+            <img src="photos/logo.png" class="logo" alt="logo">
+        </div>
+        <!--the main minue-->
+        <nav class="nav">
+            <a href="index.html">home</a>
+            <a href="share.html">share meal</a>
+            <a href="volunteer.html">volunteer</a>
+            <a href="contact us.html" class="active">contact us</a>
+        </nav>
+
+    </header>
+
+    <!--main section-->
+    <div class="intro">
+        <h1>"sign as a volunteer"</h1>
+        <h2>"Join as a volunteer to deliver food to families in need."</h2>
+        <h3>Fill the form </h3>
+    </div>
+
+
+    <!--for the form-->
+    <div class="container">
+        <!--image-->
+        <img src="photos/share the food.png" class="volunteer" alt="volunteer">
+
+        <form action="" method="post" class="form-section">
+            <label for="name">First Name and surname</label>
+            <input type="text" id="First name" name="firstname" required><br>
+
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" required><br>
+
+            <label for="email">your email</label>
+            <input type="email" id="your email" name="email" required><br>
+
+            <label for="Governorates">The Governorates</label>
+            <select type="Governorates" id="Governorates" name="Governorates" required><br>
+                <option value="0"></option>
+                <option value="1">Abyan</option>
+                <option value="1">Aden</option>
+                <option value="3">Al Bayda</option>
+                <option value="5">AL Dhale'e</option>
+                <option value="6">Al Hudaydah</option>
+                <option value="7">Al Jawf</option>
+                <option value="8">Al Mahrah</option>
+                <option value="9">Al Mahwit</option>
+                <option value="10">Amran</option>
+                <option value="11">Dhamar</option>
+                <option value="12">Hadhramaut</option>
+                <option value="13">Hajjah</option>
+                <option value="14">Ibb</option>
+                <option value="15">Lahj</option>
+                <option value="16">Marib</option>
+                <option value="17">Raymah</option>
+                <option value="18">Sana'a</option>
+                <option value="19">Saada</option>
+                <option value="20">Shabwah</option>
+                <option value="21">Socotra</option>
+                <option value="22">Taiz</option><br>
+            </select><br>
+
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date"><br>
+
+            <label for="availability">Availability</label>
+            <select id="availability" name="availability">
+                <option value="morning">morning</option>
+                <option value="afternoon">night</option>
+            </select>
+
+            <label for="info.">Additional information</label>
+            <textarea id="messege" name="messege" rows="3"></textarea>
+            <!--for botton-->
+            <div class="button">
+                <button type="submit" id="submit">submit</button>
+
+                <button type="reset" class="reset">clear</button>
+
+            </div>
+        </form>
+    </div>
+    <footer class="main-footer">
+        📍 Yemen, Sana'a city
+        📧 share.Yefood@gmail.com
+        🕒 8 AM- 6 PM, Sun.-Thu.
+    </footer>
+</body>
+
+</html>
